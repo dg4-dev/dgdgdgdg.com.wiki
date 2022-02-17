@@ -1,8 +1,8 @@
- 1. [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+ 1. ★[Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
     
     HTMLの終了タグを自動で書いてくれる。閉じ忘れがない
 
- 1. [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)
+ 1. ★[Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)
     
     HTMLの開始タグを修正したとき、終了タグも同じものにしてくれる
 
@@ -18,7 +18,7 @@
     
     ESLintを使えるようにする
 
- 1. [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
+ 1. ★[Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
     
     リポジトリのGitグラフを表示し、グラフからGitアクションを簡単に実行できる
 
@@ -34,11 +34,11 @@
     
     フォントファイル(`.ttf`)のプレビュー
 
- 1. [Live Sass Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
+ 1. ★[Live Sass Compiler](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass)
     
     sassやscssをcssにコンパイルする
 
- 1. [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+ 1. ★[Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
     
     VS Codeに簡易ローカルサーバを立てる
 
@@ -50,19 +50,19 @@
     
     Markdown記法が読みやすく適切に書けているかをチェックする
 
- 1. [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+ 1. ★[Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
     
     エクスプローラーに表示されるファイルのアイコンをわかりやすいデザインにする
 
- 1. [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+ 1. ★[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
     
     コードを保存するタイミングで自動整形してくれる
 
- 1. [Sass](https://marketplace.visualstudio.com/items?itemName=Syler.sass-indented)
+ 1. ★[Sass](https://marketplace.visualstudio.com/items?itemName=Syler.sass-indented)
 
     Sassのハイライトや自動整形
 
- 1. [stylus](https://marketplace.visualstudio.com/items?itemName=sysoev.language-stylus)
+ 1. ★[stylus](https://marketplace.visualstudio.com/items?itemName=sysoev.language-stylus)
     
     Stylusを使えるようにする
 
